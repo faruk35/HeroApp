@@ -1,0 +1,662 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1540350394557-8d14678e7f91?w=500&q=80",
+    "title": "TaskMaster Pro",
+    "companyName": "Productivity Labs",
+    "description": "TaskMaster Pro is a comprehensive productivity and task management application built specifically for professionals, teams, and individuals who juggle multiple responsibilities every day. Unlike basic to-do list apps, TaskMaster Pro focuses on structured productivity, allowing users to break large projects into manageable tasks and sub-tasks with unlimited nesting. This ensures that even the most complex workflows remain organized and easy to track.\n\nThe app offers multiple task visualization modes, including traditional lists, kanban boards, and timeline views, so users can choose the style that best fits their working habits. Whether you are a freelancer managing client deliverables or a project manager coordinating a team, TaskMaster Pro adapts to your workflow seamlessly. Real-time collaboration features allow team members to comment on tasks, attach files, and receive instant updates whenever changes are made.\n\nOne of the standout features of TaskMaster Pro is its built-in time tracking system. Users can track how long each task takes, analyze productivity trends, and generate reports to improve time management. This is especially valuable for professionals who bill clients by the hour or want better insight into how their time is spent.\n\nTaskMaster Pro also integrates deeply with popular calendar services, ensuring deadlines and reminders are always visible. Smart notifications help users stay focused without becoming overwhelmed, while cloud synchronization keeps data accessible across devices. With a clean interface, powerful features, and a focus on efficiency, TaskMaster Pro is an ideal solution for anyone serious about productivity and goal achievement.",
+    "size": 45.2,
+    "reviews": 12500,
+    "ratingAvg": 4.7,
+    "downloads": 500000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 200
+      },
+      {
+        "name": "2 star",
+        "count": 300
+      },
+      {
+        "name": "3 star",
+        "count": 800
+      },
+      {
+        "name": "4 star",
+        "count": 2200
+      },
+      {
+        "name": "5 star",
+        "count": 9000
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&q=80",
+    "title": "ZenFlow Meditation",
+    "companyName": "Mindfulness Media",
+ "description": "ZenFlow Meditation is a thoughtfully designed mental wellness application that helps users find calm, focus, and balance in their daily lives. Created for beginners and experienced practitioners alike, ZenFlow provides an extensive library of guided meditation sessions covering stress relief, mindfulness, emotional healing, and deep relaxation. Each session is crafted by experienced instructors to ensure an authentic and effective meditation experience.\n\nThe app stands out with its intelligent personalization system. By analyzing user behavior and optional biometric data from supported wearable devices, ZenFlow can suggest specific breathing exercises or meditation sessions during moments of increased stress. This proactive approach makes mental wellness more accessible and practical in everyday situations.\n\nZenFlow also features a rich collection of ambient soundscapes, including nature sounds, calming music, and immersive audio environments designed to promote relaxation and better sleep. For users struggling with insomnia, the app offers professionally narrated sleep stories that guide the mind into a restful state.\n\nA clean and minimal interface ensures a distraction-free experience, allowing users to focus entirely on their mental well-being. Daily reminders, progress tracking, and streak systems help build consistent meditation habits over time. Whether you are seeking peace after a stressful day or looking to improve long-term mental health, ZenFlow Meditation serves as a trusted companion on your wellness journey.",
+    "size": 128.5,
+    "reviews": 8900,
+    "ratingAvg": 4.8,
+    "downloads": 1000000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 100
+      },
+      {
+        "name": "2 star",
+        "count": 150
+      },
+      {
+        "name": "3 star",
+        "count": 450
+      },
+      {
+        "name": "4 star",
+        "count": 1200
+      },
+      {
+        "name": "5 star",
+        "count": 7000
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?w=500&q=80",
+    "title": "PixelArt Studio",
+    "companyName": "Creative Suite Inc.",
+ "description": "PixelArt Studio is a powerful creative application that brings professional-grade photo editing and digital illustration tools directly to your mobile device. Designed for photographers, illustrators, and digital artists, the app offers a robust layer-based editing system that allows users to create complex compositions with precision and flexibility.\n\nThe application includes an extensive library of customizable brushes, advanced color grading tools, and non-destructive editing features that ensure original assets remain untouched. Artists can experiment freely, knowing their work is always safe. AI-powered tools such as smart object removal and automatic enhancements significantly reduce editing time while maintaining high-quality results.\n\nPixelArt Studio supports high-resolution images and RAW file formats, making it suitable for professional workflows. The intuitive interface ensures that both beginners and experienced creators can navigate tools efficiently without a steep learning curve.\n\nWith frequent updates, cloud saving options, and seamless export features, PixelArt Studio is an all-in-one creative solution for mobile artists who demand performance, control, and artistic freedom wherever they go.",
+    "size": 210.3,
+    "reviews": 4200,
+    "ratingAvg": 4.2,
+    "downloads": 250000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 300
+      },
+      {
+        "name": "2 star",
+        "count": 400
+      },
+      {
+        "name": "3 star",
+        "count": 600
+      },
+      {
+        "name": "4 star",
+        "count": 900
+      },
+      {
+        "name": "5 star",
+        "count": 2000
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80",
+    "title": "FitQuest RPG",
+    "companyName": "Active Gaming",
+"description": "FitQuest RPG is an innovative fitness application that transforms everyday workouts into an engaging role-playing game. By combining physical activity with game mechanics, FitQuest RPG motivates users to stay active while having fun. Real-world actions such as walking, running, or completing strength exercises earn experience points, unlock achievements, and help users progress their in-game character.\n\nThe app encourages consistency through quests, challenges, and rewards that make fitness feel like an adventure rather than a chore. Users can battle virtual monsters by completing workouts, join group challenges with friends, and maintain streaks to unlock rare in-game items.\n\nFitQuest RPG supports a wide range of fitness activities and integrates with popular fitness trackers for accurate data collection. Social features allow users to form teams, compete on leaderboards, and support each other’s progress.\n\nWith immersive visuals, rewarding gameplay, and real health benefits, FitQuest RPG is ideal for users who struggle with traditional fitness routines and want a more engaging approach to staying active.",
+    "size": 340.0,
+    "reviews": 15600,
+    "ratingAvg": 4.5,
+    "downloads": 750000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 500
+      },
+      {
+        "name": "2 star",
+        "count": 600
+      },
+      {
+        "name": "3 star",
+        "count": 1500
+      },
+      {
+        "name": "4 star",
+        "count": 3000
+      },
+      {
+        "name": "5 star",
+        "count": 10000
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500&q=80",
+    "title": "FinCheck Wallet",
+    "companyName": "SecureFinance",
+"description": "FinCheck Wallet is a secure and intelligent personal finance management application designed to help users take control of their money with confidence. The app automatically syncs with thousands of financial institutions worldwide, categorizing expenses and providing clear insights into spending habits.\n\nAdvanced budgeting tools allow users to set financial goals, track monthly expenses, and identify opportunities to save. Real-time alerts notify users of unusual transactions, helping prevent fraud and overspending. Data security is a top priority, with industry-standard encryption ensuring sensitive information remains protected.\n\nFinCheck Wallet also offers visual reports and analytics that make financial planning simple and accessible, even for users without a finance background. Whether managing daily expenses or planning long-term savings, FinCheck Wallet empowers users to make informed financial decisions and build a more secure future.",
+    "size": 32.8,
+    "reviews": 21000,
+    "ratingAvg": 4.6,
+    "downloads": 2000000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 400
+      },
+      {
+        "name": "2 star",
+        "count": 800
+      },
+      {
+        "name": "3 star",
+        "count": 1800
+      },
+      {
+        "name": "4 star",
+        "count": 5000
+      },
+      {
+        "name": "5 star",
+        "count": 13000
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=500&q=80",
+    "title": "LinguaJump",
+    "companyName": "Global Talk",
+"description": "LinguaJump is a modern language learning application designed to help users achieve real conversational fluency rather than simply memorizing grammar rules. The app focuses on practical communication skills, allowing learners to speak, listen, and respond naturally in real-life situations. From beginners starting their first foreign language to advanced learners refining pronunciation, LinguaJump adapts to different skill levels.\n\nA key strength of LinguaJump is its interactive speech recognition technology. Users can practice speaking with instant feedback on pronunciation, tone, and clarity, helping them gain confidence quickly. Short, focused lessons ensure that learning fits easily into daily routines, making it ideal for busy students and professionals.\n\nThe app uses smart progress tracking to identify weak areas and recommend personalized exercises. Instead of overwhelming users with long lessons, LinguaJump breaks learning into manageable sessions that emphasize repetition and real usage. Cultural tips and contextual examples help learners understand not just the language, but how it is used in everyday life.\n\nWith a clean interface, engaging challenges, and practical learning methods, LinguaJump transforms language learning into an enjoyable and effective experience. It is especially valuable for users who want to speak confidently rather than simply pass exams.",
+    "size": 88.4,
+    "reviews": 33000,
+    "ratingAvg": 4.9,
+    "downloads": 5000000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 200
+      },
+      {
+        "name": "2 star",
+        "count": 300
+      },
+      {
+        "name": "3 star",
+        "count": 500
+      },
+      {
+        "name": "4 star",
+        "count": 4000
+      },
+      {
+        "name": "5 star",
+        "count": 28000
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=500&q=80",
+    "title": "Cookly: Smart Recipes",
+    "companyName": "Kitchen Tech",
+ "description": "Cookly: Smart Recipes is an intelligent cooking assistant designed to make everyday meal planning simple and stress-free. Instead of forcing users to search endlessly for recipes, Cookly analyzes the ingredients already available in the kitchen and suggests delicious meals instantly. This approach saves time, reduces food waste, and makes home cooking more enjoyable.\n\nPowered by advanced AI, Cookly adapts its recommendations based on dietary preferences, allergies, and cooking skill levels. Whether you are a beginner learning basic meals or an experienced home chef experimenting with new flavors, the app provides clear instructions and helpful tips.\n\nEach recipe includes step-by-step guidance, preparation time estimates, and nutritional information to support healthier eating habits. The app also offers meal planning features that help users organize weekly menus and shopping lists efficiently.\n\nWith its intuitive design and smart recommendations, Cookly transforms cooking from a daily challenge into a creative and rewarding experience. It is ideal for busy families, students, and anyone looking to cook smarter with what they already have.",
+    "size": 56.1,
+    "reviews": 6700,
+    "ratingAvg": 4.3,
+    "downloads": 400000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 400
+      },
+      {
+        "name": "2 star",
+        "count": 500
+      },
+      {
+        "name": "3 star",
+        "count": 800
+      },
+      {
+        "name": "4 star",
+        "count": 1500
+      },
+      {
+        "name": "5 star",
+        "count": 3500
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=500&q=80",
+    "title": "SkyView Stargazer",
+    "companyName": "Cosmos Explorers",
+ "description": "SkyView Stargazer is an educational and immersive astronomy application that allows users to explore the night sky with ease. Using augmented reality technology, the app identifies stars, planets, and constellations simply by pointing a mobile device toward the sky. This makes learning astronomy accessible to beginners while remaining informative for experienced stargazers.\n\nThe app provides detailed information about celestial objects, including names, distances, and historical significance. Interactive guides and real-time tracking help users understand seasonal sky changes and major astronomical events such as meteor showers and eclipses.\n\nSkyView Stargazer also includes offline functionality, making it usable even in remote locations with limited connectivity. A clean interface ensures that users can focus on exploration without unnecessary distractions.\n\nWhether used for education, hobbyist stargazing, or casual curiosity, SkyView Stargazer turns the night sky into a fascinating and interactive learning experience for users of all ages.",
+    "size": 195.0,
+    "reviews": 12000,
+    "ratingAvg": 4.8,
+    "downloads": 1200000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 150
+      },
+      {
+        "name": "2 star",
+        "count": 250
+      },
+      {
+        "name": "3 star",
+        "count": 600
+      },
+      {
+        "name": "4 star",
+        "count": 2000
+      },
+      {
+        "name": "5 star",
+        "count": 9000
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=500&q=80",
+    "title": "CodeBreak",
+    "companyName": "Dev Academy",
+    "description": "Master coding on the go with CodeBreak. Whether you are interested in Python, JavaScript, C++, or Swift, our interactive coding environment allows you to write code.g augmented reality technology, the app identifies stars, planets, and constellations simply by pointing a mobile device toward the sky. This makes learning astronomy accessible to beginners while remaining informative for experienced stargazers.\n\nThe app provides detailed information about celestial objects, including names, distances, and historical significance. Interactive guides and real-time tracking help users understand seasonal sky changes and major astronomical events such as meteor showers and eclipses.\n\nSkyView Stargazer also includes offline functionality, making it usable even in remote locations with limited connectivity. A clean interface ensures that users can focus on exploration wi",
+    "size": 72.5,
+    "reviews": 18400,
+    "ratingAvg": 4.6,
+    "downloads": 950000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 400
+      },
+      {
+        "name": "2 star",
+        "count": 600
+      },
+      {
+        "name": "3 star",
+        "count": 1400
+      },
+      {
+        "name": "4 star",
+        "count": 4000
+      },
+      {
+        "name": "5 star",
+        "count": 12000
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=500&q=80",
+    "title": "VeloTrack Cycling",
+    "companyName": "Pedal Power",
+    "description": "VeloTrack is the most advanced tracking app for cyclists of all levels. From casual commuters to professional racers, VeloTrack provides detailee kitchen and suggests delicious meals instantly. This approach saves time, reduces food waste, and makes home cooking more enjoyable.\n\nPowered by advanced AI, Cookly adapts its recommendations based on dietary preferences, allergies, and cooking skill levels. Whether you are a beginner learning basic meals or an experienced home chef experimenting with new flavors, the app provides clear instructions and helpful tips.\n\nEach recipe includes step-by-step guidance, preparation time estimates, and nutritional information to support healthier eating habits. The app also offers meal planning features that help users ord telemetry.",
+    "size": 64.9,
+    "reviews": 5100,
+    "ratingAvg": 4.4,
+    "downloads": 300000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 200
+      },
+      {
+        "name": "2 star",
+        "count": 300
+      },
+      {
+        "name": "3 star",
+        "count": 700
+      },
+      {
+        "name": "4 star",
+        "count": 1400
+      },
+      {
+        "name": "5 star",
+        "count": 2500
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=500&q=80",
+    "title": "AudioBooker",
+    "companyName": "Sonic Library",
+    "description": "Discover your next favorite story with AudioBooker. We offer a curated collection of over 200,000 audiobooks, from the latest bestsellers to timeless ccovering stress relief, mindfulness, emotional healing, and deep relaxation. Each session is crafted by experienced instructors to ensure an authentic and effective meditation experience.\n\nThe app stands out with its intelligent personalization system. By analyzing user behavior and optional biometric data from supported wearable devices, ZenFlow can suggest specific breathing exercises or meditation sessions during moments of increased stress. This proactive approach makes mental wellness more accessible and practical in everyday situations.\n\nZenFlow also features a rich collection of ambient soundscapes, including nature sounds, calming music, and immersive audio environments designed to promote relaxation and better sleep. For users struggling with insomnia, the app offers professionally narrated sleep stories that guide the mind into a restful state.\n\nA clean and minimal interface ensures a distraction-free experience, allowing users to focus entirely on their mental well-being. Daily reminders, progress tracking, and streak systems help build consistent meditation habits over time. Whether you are seeking peace after a stressful day or looking to improve long-term mental health, ZenFlow Meditation serves as a trusted companion on your wellness joulassics.",
+    "size": 48.0,
+    "reviews": 27500,
+    "ratingAvg": 4.7,
+    "downloads": 4000000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 500
+      },
+      {
+        "name": "2 star",
+        "count": 1000
+      },
+      {
+        "name": "3 star",
+        "count": 2000
+      },
+      {
+        "name": "4 star",
+        "count": 6000
+      },
+      {
+        "name": "5 star",
+        "count": 18000
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://images.unsplash.com/photo-1504370805625-d32c54b16100?w=500&q=80",
+    "title": "WeatherPlus Hyperlocal",
+    "companyName": "Meteorology Solutions",
+    "description": "WeatherPlus goes beyond general forecasts by providing minute-by-minute rain predictions for your exact street address. Most accurate dataing habits. Whether you are a freelancer managing client deliverables or a project manager coordinating a team, TaskMaster Pro adapts to your workflow seamlessly. Real-time collaboration features allow team members to comment on tasks, attach files, and receive instant updates whenever changes are made.\n\nOne of the standout features of TaskMaster Pro is its built-in time tracking system. Users can track how long each task takes, analyze productivity trends, and generate reports to improve time management. This is especially valuable for professionals who bill clients by the hour or want better insight into how their time is spent.\n\nTaskMaster Pro also integrates deeply with popular calendar services, ensuring deadlines and reminders are always visible. Smart notifications help users stay focused without becoming overwhelmed, while cloud synchronization keeps data accessible across devices. With a clean  available.",
+    "size": 15.4,
+    "reviews": 54000,
+    "ratingAvg": 4.5,
+    "downloads": 10000000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 2000
+      },
+      {
+        "name": "2 star",
+        "count": 3000
+      },
+      {
+        "name": "3 star",
+        "count": 5000
+      },
+      {
+        "name": "4 star",
+        "count": 14000
+      },
+      {
+        "name": "5 star",
+        "count": 30000
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=500&q=80",
+    "title": "GardenHelper AI",
+    "companyName": "Green Thumb Tech",
+    "description": "Transform your backyard into a ing habits. Whether you are a freelancer managing client deliverables or a project manager coordinating a team, TaskMaster Pro adapts to your workflow seamlessly. Real-time collaboration features allow team members to comment on tasks, attach files, and receive instant updates whenever changes are made.\n\nOne of the standout features of TaskMaster Pro is its built-in time tracking system. Users can track how long each task takes, analyze productivity trends, and generate reports to improve time management. This is especially valuable for professionals who bill clients by the hour or want better insight into how their time is spent.\n\nTaskMaster Pro also integrates deeply with popular calendar services, ensuring deadlines and reminders are always visible. Smart notifications help users stay focused without becoming overwhelmed, while cloud synchronization keeps data accessible across devices. With a clean flourishing oasis with GardenHelper AI. Identifies over 10,000 plant species instantly and provide custom care schedules.",
+    "size": 92.1,
+    "reviews": 3200,
+    "ratingAvg": 4.1,
+    "downloads": 150000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 300
+      },
+      {
+        "name": "2 star",
+        "count": 400
+      },
+      {
+        "name": "3 star",
+        "count": 500
+      },
+      {
+        "name": "4 star",
+        "count": 800
+      },
+      {
+        "name": "5 star",
+        "count": 1200
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=500&q=80",
+    "title": "NoteScape",
+    "companyName": "Infinitely Write",
+    "description": "NoteScape is a revolutionary note-taking app that uses a non-linear canvas, allowing you to map your thoughts in a way that mimics the human braining habits. Whether you are a freelancer managing client deliverables or a project manager coordinating a team, TaskMaster Pro adapts to your workflow seamlessly. Real-time collaboration features allow team members to comment on tasks, attach files, and receive instant updates whenever changes are made.\n\nOne of the standout features of TaskMaster Pro is its built-in time tracking system. Users can track how long each task takes, analyze productivity trends, and generate reports to improve time management. This is especially valuable for professionals who bill clients by the hour or want better insight into how their time is spent.\n\nTaskMaster Pro also integrates deeply with popular calendar services, ensuring deadlines and reminders are always visible. Smart notifications help users stay focused without becoming overwhelmed, while cloud synchronization keeps data accessible across devices. With a clean .",
+    "size": 28.7,
+    "reviews": 9800,
+    "ratingAvg": 4.6,
+    "downloads": 600000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 200
+      },
+      {
+        "name": "2 star",
+        "count": 400
+      },
+      {
+        "name": "3 star",
+        "count": 1000
+      },
+      {
+        "name": "4 star",
+        "count": 2200
+      },
+      {
+        "name": "5 star",
+        "count": 6000
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=500&q=80",
+    "title": "AutoFix Mechanic",
+    "companyName": "Garage Solutions",
+    "description": "Save money on car repairs with AutoFix Mechanic. This app connects to your car's OBD-II port to translate check engine lights into plain English.ing habits. Whether you are a freelancer managing client deliverables or a project manager coordinating a team, TaskMaster Pro adapts to your workflow seamlessly. Real-time collaboration features allow team members to comment on tasks, attach files, and receive instant updates whenever changes are made.\n\nOne of the standout features of TaskMaster Pro is its built-in time tracking system. Users can track how long each task takes, analyze productivity trends, and generate reports to improve time management. This is especially valuable for professionals who bill clients by the hour or want better insight into how their time is spent.\n\nTaskMaster Pro also integrates deeply with popular calendar services, ensuring deadlines and reminders are always visible. Smart notifications help users stay focused without becoming overwhelmed, while cloud synchronization keeps data accessible across devices. With a clean ",
+    "size": 41.5,
+    "reviews": 14200,
+    "ratingAvg": 4.4,
+    "downloads": 850000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 800
+      },
+      {
+        "name": "2 star",
+        "count": 1000
+      },
+      {
+        "name": "3 star",
+        "count": 1400
+      },
+      {
+        "name": "4 star",
+        "count": 3000
+      },
+      {
+        "name": "5 star",
+        "count": 8000
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=500&q=80",
+    "title": "StarChef Academy",
+    "companyName": "Culinary Masters",
+    "description": "StarChef Academy is a premium cooking education platform that brings world-class culinary school techniques directly to your kitchen. Professional lessons.",
+    "size": 245.8,
+    "reviews": 3400,
+    "ratingAvg": 4.9,
+    "downloads": 120000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 50
+      },
+      {
+        "name": "2 star",
+        "count": 50
+      },
+      {
+        "name": "3 star",
+        "count": 100
+      },
+      {
+        "name": "4 star",
+        "count": 400
+      },
+      {
+        "name": "5 star",
+        "count": 2800
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500&q=80",
+    "title": "VaultBox Password Manager",
+    "companyName": "CyberShield Tech",
+    "description": "VaultBox is a zero-knowledge security suite designed to protect your entire digital identity. AES-256 bit encryption for your notes and passwords.",
+    "size": 18.2,
+    "reviews": 45000,
+    "ratingAvg": 4.8,
+    "downloads": 5000000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 500
+      },
+      {
+        "name": "2 star",
+        "count": 800
+      },
+      {
+        "name": "3 star",
+        "count": 1200
+      },
+      {
+        "name": "4 star",
+        "count": 7500
+      },
+      {
+        "name": "5 star",
+        "count": 35000
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=500&q=80",
+    "title": "AstroSim: Mars Colony",
+    "companyName": "Red Planet Games",
+"description": "AstroSim: Mars Colony is a high-fidelity simulation game that challenges players to build and manage humanity’s first settlement on Mars. Designed for strategy and simulation enthusiasts, the game combines scientific realism with engaging gameplay mechanics. Players must manage resources, maintain life-support systems, and ensure the survival of colonists in a harsh extraterrestrial environment.\n\nThe game emphasizes decision-making, long-term planning, and adaptability. Environmental hazards, limited resources, and unpredictable events require players to think critically and adjust strategies continuously. Realistic physics and space science principles add depth and immersion to the experience.\n\nAstroSim features detailed base-building systems, research progression, and colony expansion mechanics. Visuals and sound design enhance realism, making players feel truly immersed in the Martian landscape.\n\nWith its challenging gameplay and educational elements, AstroSim: Mars Colony offers a rewarding experience for players who enjoy deep simulations and futuristic exploration.",
+    "size": 890.5,
+    "reviews": 12800,
+    "ratingAvg": 4.4,
+    "downloads": 1000000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 600
+      },
+      {
+        "name": "2 star",
+        "count": 900
+      },
+      {
+        "name": "3 star",
+        "count": 1800
+      },
+      {
+        "name": "4 star",
+        "count": 2500
+      },
+      {
+        "name": "5 star",
+        "count": 7000
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://images.unsplash.com/photo-1444212477490-ca407925329e?w=500&q=80",
+    "title": "SleepSync AI",
+    "companyName": "Deep Rest Labs",
+"description": "SleepSync AI is an advanced sleep optimization application designed to improve sleep quality through intelligent analysis and personalized insights. Unlike traditional sleep trackers, SleepSync AI focuses on understanding individual sleep patterns and circadian rhythms without requiring wearable devices.\n\nThe app analyzes sleep cycles, environmental factors, and user habits to generate actionable recommendations. Personalized schedules help users fall asleep faster, wake up refreshed, and maintain consistent sleep routines. Gentle alarms and relaxation tools support a natural waking process.\n\nSleepSync AI also provides educational insights about sleep health, helping users understand how lifestyle choices affect rest. Progress tracking allows users to monitor improvements over time and adjust habits accordingly.\n\nBy combining technology with behavioral science, SleepSync AI empowers users to take control of their sleep and overall well-being in a simple and effective way.",
+    "size": 52.3,
+    "reviews": 22100,
+    "ratingAvg": 4.6,
+    "downloads": 2500000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 400
+      },
+      {
+        "name": "2 star",
+        "count": 700
+      },
+      {
+        "name": "3 star",
+        "count": 2000
+      },
+      {
+        "name": "4 star",
+        "count": 5000
+      },
+      {
+        "name": "5 star",
+        "count": 14000
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
+    "title": "EcoMap: Green Living",
+    "companyName": "Sustainability Project",
+"description": "EcoMap: Green Living is a sustainability-focused application designed to help individuals reduce their environmental impact through informed choices. The app provides a comprehensive guide to eco-friendly living by highlighting zero-waste stores, sustainable businesses, and environmentally conscious services nearby.\n\nUsing an interactive map, EcoMap allows users to discover local options for recycling, refill stations, organic products, and green alternatives. Educational content explains sustainable practices in simple terms, making eco-friendly living accessible to everyone.\n\nUsers can track personal sustainability goals, learn practical tips, and stay updated on environmental initiatives within their community. The app encourages mindful consumption and supports long-term behavior change.\n\nEcoMap: Green Living serves as a practical companion for anyone committed to protecting the environment and adopting a more sustainable lifestyle.",
+    "size": 39.4,
+    "reviews": 1500,
+    "ratingAvg": 4.2,
+    "downloads": 50000,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 100
+      },
+      {
+        "name": "2 star",
+        "count": 150
+      },
+      {
+        "name": "3 star",
+        "count": 250
+      },
+      {
+        "name": "4 star",
+        "count": 400
+      },
+      {
+        "name": "5 star",
+        "count": 600
+      }
+    ]
+  }
+]
