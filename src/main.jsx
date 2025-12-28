@@ -20,7 +20,7 @@ const router = createBrowserRouter([
       {
         index : true,
         element: <Home></Home>,
-        loader : () => fetch('bigData.json')
+        loader : () => fetch('/bigData.json')
       },
       {
         path: '/apps',

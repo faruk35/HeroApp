@@ -9,7 +9,7 @@ const useApps = () => {
 
     useEffect(()=>{
         setLoading(true);
-        axios('../bigData.json')
+        axios('/bigData.json')
             .then(data => setApps(data))
             .catch(err => setError(err))
             .finally( () => setLoading(false))
